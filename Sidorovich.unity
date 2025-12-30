@@ -2008,9 +2008,21 @@ MonoBehaviour:
     - {fileID: 11400000, guid: a8a8145fa1ff911469aa00a5b546e35e, type: 2}
     - {fileID: 11400000, guid: 9df56e4188844f6478fa06b4f088afa5, type: 2}
     - {fileID: 11400000, guid: 4e749297ba8d96545b7f39651adaed4b, type: 2}
+    - {fileID: 11400000, guid: 4f151d9f1ab0fb8439158da010ac73f7, type: 2}
+    - {fileID: 11400000, guid: e0614602f2d97884399ca30264a4cd91, type: 2}
     - {fileID: 11400000, guid: f04bd234bd2226f459b2ce7f59f988c0, type: 2}
     - {fileID: 11400000, guid: cdf1844c6e201b14596b38824b2f711a, type: 2}
     - {fileID: 11400000, guid: 9e869cc6f4472de4892c7899516598bc, type: 2}
+    - {fileID: 11400000, guid: 2c78931a88921154db7ba1e1fc8388a5, type: 2}
+    - {fileID: 11400000, guid: bb451b514b288364d9e4c1ff62d41e94, type: 2}
+    - {fileID: 11400000, guid: a6c9dede2738513469aceec468c5dfde, type: 2}
+    - {fileID: 11400000, guid: 5463594966ef4884399fd686fdf4c701, type: 2}
+    - {fileID: 11400000, guid: 1f514d523f9e90e40a80d2e78358c758, type: 2}
+    - {fileID: 11400000, guid: 8ada44299ad85c041b534d1e5b901546, type: 2}
+    - {fileID: 11400000, guid: 100141309c8d57b45bea221dee54fe10, type: 2}
+    - {fileID: 11400000, guid: b62822e7463f90143b359209f2c434a4, type: 2}
+    - {fileID: 11400000, guid: b33342fa0fd3ddc40a6d73279771da29, type: 2}
+    - {fileID: 11400000, guid: 757b034b9a454564ebaacaf69d7bf58c, type: 2}
     SerializedBytesString: 
     Prefab: {fileID: 0}
     PrefabModificationsReferencedUnityObjects: []
@@ -2063,7 +2075,7 @@ MonoBehaviour:
       Data: 
     - Name: 
       Entry: 12
-      Data: 3
+      Data: 5
     - Name: 
       Entry: 7
       Data: 
@@ -2076,7 +2088,7 @@ MonoBehaviour:
         UnityEngine.CoreModule]], mscorlib
     - Name: 
       Entry: 12
-      Data: 6
+      Data: 8
     - Name: 
       Entry: 10
       Data: 0
@@ -2095,6 +2107,12 @@ MonoBehaviour:
     - Name: 
       Entry: 10
       Data: 5
+    - Name: 
+      Entry: 10
+      Data: 6
+    - Name: 
+      Entry: 10
+      Data: 7
     - Name: 
       Entry: 13
       Data: 
@@ -2119,10 +2137,10 @@ MonoBehaviour:
       Data: 2
     - Name: 
       Entry: 10
-      Data: 6
+      Data: 8
     - Name: 
       Entry: 10
-      Data: 7
+      Data: 9
     - Name: 
       Entry: 13
       Data: 
@@ -2144,10 +2162,84 @@ MonoBehaviour:
         UnityEngine.CoreModule]], mscorlib
     - Name: 
       Entry: 12
-      Data: 1
+      Data: 5
     - Name: 
       Entry: 10
-      Data: 8
+      Data: 10
+    - Name: 
+      Entry: 10
+      Data: 11
+    - Name: 
+      Entry: 10
+      Data: 12
+    - Name: 
+      Entry: 10
+      Data: 13
+    - Name: 
+      Entry: 10
+      Data: 14
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 11
+    - Name: $v
+      Entry: 7
+      Data: 7|System.Collections.Generic.List`1[[UnityEngine.Playables.PlayableAsset,
+        UnityEngine.CoreModule]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 10
+      Data: 15
+    - Name: 
+      Entry: 10
+      Data: 16
+    - Name: 
+      Entry: 10
+      Data: 17
+    - Name: 
+      Entry: 10
+      Data: 18
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 13
+    - Name: $v
+      Entry: 7
+      Data: 8|System.Collections.Generic.List`1[[UnityEngine.Playables.PlayableAsset,
+        UnityEngine.CoreModule]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 10
+      Data: 19
+    - Name: 
+      Entry: 10
+      Data: 20
     - Name: 
       Entry: 13
       Data: 
@@ -2245,7 +2337,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1042595482}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: cdf1844c6e201b14596b38824b2f711a, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: 757b034b9a454564ebaacaf69d7bf58c, type: 2}
   m_InitialState: 0
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
@@ -2286,6 +2378,54 @@ PlayableDirector:
   - key: {fileID: 5312261208421500592, guid: 9e869cc6f4472de4892c7899516598bc, type: 2}
     value: {fileID: 1900501399}
   - key: {fileID: -6104706454190037036, guid: 9e869cc6f4472de4892c7899516598bc, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: 2c78931a88921154db7ba1e1fc8388a5, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: 2c78931a88921154db7ba1e1fc8388a5, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: bb451b514b288364d9e4c1ff62d41e94, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: bb451b514b288364d9e4c1ff62d41e94, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: a6c9dede2738513469aceec468c5dfde, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: a6c9dede2738513469aceec468c5dfde, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: 1f514d523f9e90e40a80d2e78358c758, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: 1f514d523f9e90e40a80d2e78358c758, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: 8ada44299ad85c041b534d1e5b901546, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: 8ada44299ad85c041b534d1e5b901546, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: 100141309c8d57b45bea221dee54fe10, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: 100141309c8d57b45bea221dee54fe10, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: b62822e7463f90143b359209f2c434a4, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: b62822e7463f90143b359209f2c434a4, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: 5463594966ef4884399fd686fdf4c701, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: 5463594966ef4884399fd686fdf4c701, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: 4f151d9f1ab0fb8439158da010ac73f7, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: 4f151d9f1ab0fb8439158da010ac73f7, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: e0614602f2d97884399ca30264a4cd91, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: e0614602f2d97884399ca30264a4cd91, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: b33342fa0fd3ddc40a6d73279771da29, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: b33342fa0fd3ddc40a6d73279771da29, type: 2}
+    value: {fileID: 1205507553}
+  - key: {fileID: 5312261208421500592, guid: 757b034b9a454564ebaacaf69d7bf58c, type: 2}
+    value: {fileID: 1900501399}
+  - key: {fileID: -6104706454190037036, guid: 757b034b9a454564ebaacaf69d7bf58c, type: 2}
     value: {fileID: 1205507553}
   m_ExposedReferences:
     m_References: []
@@ -2863,7 +3003,7 @@ Light:
   m_Type: 0
   m_Shape: 0
   m_Color: {r: 0.390566, g: 0.73710686, b: 1, a: 1}
-  m_Intensity: 2.112032
+  m_Intensity: 1.8608422
   m_Range: 1.73
   m_SpotAngle: 107.6
   m_InnerSpotAngle: 21.80208
@@ -3236,7 +3376,7 @@ Light:
   m_Type: 0
   m_Shape: 0
   m_Color: {r: 0, g: 0.71201944, b: 1, a: 1}
-  m_Intensity: 1.3589255
+  m_Intensity: 1.3423673
   m_Range: 1.38
   m_SpotAngle: 84.3
   m_InnerSpotAngle: 21.80208
