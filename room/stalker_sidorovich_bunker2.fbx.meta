@@ -1,0 +1,284 @@
+fileFormatVersion: 2
+guid: f085d56697d663f42866be5c9ba2feca
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crete_crete_floor4a_1
+    second: {fileID: 2100000, guid: d3c8bad862d475443a929195d2d94fb4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crete_crete_plitka_qllab
+    second: {fileID: 2100000, guid: aacfc4b6ff0bd7444945daceb4cdbdb6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crete_crete_podval
+    second: {fileID: 2100000, guid: 6ded24bf20b15114b944e75c7243b774, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: door_door_trader
+    second: {fileID: 2100000, guid: f8e0c3af8a63db3419098811948b4882, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glas_glas_dirt
+    second: {fileID: 2100000, guid: 955e84b48a7555d479156d5c2d87dc68, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grnd_grnd_concrete_1
+    second: {fileID: 2100000, guid: bacf854ed55b754468568a12b3373bfa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: item_item_document_01
+    second: {fileID: 2100000, guid: dac560b786d45d847b9aaf63abb47dc8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_angar_a_b
+    second: {fileID: 2100000, guid: 70856b8c72a0c134b95bd2151bb063a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_arm_2
+    second: {fileID: 2100000, guid: 3ab9dede5b4e50147ad40f6e64e12193, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_bochka_01
+    second: {fileID: 2100000, guid: d86d461b4159a104fa64d9b0d51ab3c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_bochka_03_r
+    second: {fileID: 2100000, guid: e7ffd0326b4eb2b478f09a3a45366fd0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_fence2n
+    second: {fileID: 2100000, guid: 1b34678d8e00b8142af841f1e6f89b24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_pod_01
+    second: {fileID: 2100000, guid: 906102ed389d3ef439eedd5a1382eaaf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_rope2-1
+    second: {fileID: 2100000, guid: 54e4bb3537dace54685215e09f0723ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_shkaf
+    second: {fileID: 2100000, guid: 395b8dad244cb5e4db8b824daec8489a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mtl_mtl_walls2_1
+    second: {fileID: 2100000, guid: a321e8481ef2cd14c987493db5f1ff51, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_blind01
+    second: {fileID: 2100000, guid: 5b0b4cd282a60f746888e2958aebd76c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_book
+    second: {fileID: 2100000, guid: 4a25e61d2efd6184d94129df75e8f008, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_chair1a
+    second: {fileID: 2100000, guid: 64e45d928c55d34479a78173aee39d1d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_dangerbox_2
+    second: {fileID: 2100000, guid: 5c5051b8de5f950438dbbce47393b2da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_electricalunit3
+    second: {fileID: 2100000, guid: e8fbd3e2fcd05b149956d8c1ea13487a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_electricalunit3b
+    second: {fileID: 2100000, guid: f12189341dd234b43b315e6030e88380, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_lampa_g_red2
+    second: {fileID: 2100000, guid: c4f4297ce5e0e6a4fa01f01f3424f00d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_lampa_galogen
+    second: {fileID: 2100000, guid: 289c2752fd2d0b5459ebb9f20820aa2b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_lock
+    second: {fileID: 2100000, guid: b6b8fdaf672b21d409298151a99bff32, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_mus_kont_01a
+    second: {fileID: 2100000, guid: a6e24d60634a36e4c912cf9012666832, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: prop_prop_vac_2
+    second: {fileID: 2100000, guid: 2e7345f4bc1210a4b8f9b8b719691a8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ston_ston_beton_iov_06
+    second: {fileID: 2100000, guid: f5923646cf6e95541833a7d211a07155, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ston_ston_beton_pod_01
+    second: {fileID: 2100000, guid: ac1e0339bdf9338439cc3511e9b471ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ston_ston_walls1_1
+    second: {fileID: 2100000, guid: 28285eaa50a5dd04095ed6717c80c93c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_wood_jasik
+    second: {fileID: 2100000, guid: 0f2b5c27404eaff4783e6d1ab1632163, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_wood_table_01
+    second: {fileID: 2100000, guid: ce3bac72ca9104a4cb2d17a37e187c13, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_wood_table_02
+    second: {fileID: 2100000, guid: a33f8ec2139357840b94abff5b33086e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_wood_table_03
+    second: {fileID: 2100000, guid: 7f9e26e3df431554bbe7d14ab9c20733, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_wood_walls8
+    second: {fileID: 2100000, guid: 6ec6bcb7b4fe3034ca054fbdbbcdd5af, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
