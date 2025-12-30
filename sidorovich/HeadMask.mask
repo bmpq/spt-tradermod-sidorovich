@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: HeadMask
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: obj01.001
+    m_Weight: 0
+  - m_Path: trader_motion.object
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_l_thigh
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_l_thigh/bip01_l_calf
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_l_thigh/bip01_l_calf/bip01_l_foot
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_l_thigh/bip01_l_calf/bip01_l_foot/bip01_l_toe0
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_r_thigh
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_r_thigh/bip01_r_calf
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_r_thigh/bip01_r_calf/bip01_r_foot
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_r_thigh/bip01_r_calf/bip01_r_foot/bip01_r_toe0
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bip01_ponytail1
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bip01_ponytail2
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone01
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone01/bone02
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone04
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone06
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone08
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone10
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone12
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_head/bone14
+    m_Weight: 1
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger0
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger0/bip01_l_finger01
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger0/bip01_l_finger01/bip01_l_finger02
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger1
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger1/bip01_l_finger11
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger1/bip01_l_finger11/bip01_l_finger12
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger2
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger2/bip01_l_finger21
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger2/bip01_l_finger21/bip01_l_finger22
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger3
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger3/bip01_l_finger31
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_l_clavicle/bip01_l_upperarm/bip01_l_forearm/bip01_l_hand/bip01_l_finger3/bip01_l_finger31/bip01_l_finger32
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger0
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger0/bip01_r_finger01
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger0/bip01_r_finger01/bip01_r_finger02
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger1
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger1/bip01_r_finger11
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger1/bip01_r_finger11/bip01_r_finger12
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger2
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger2/bip01_r_finger21
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger2/bip01_r_finger21/bip01_r_finger22
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger3
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger3/bip01_r_finger31
+    m_Weight: 0
+  - m_Path: trader_motion.object/bip01_pelvis/bip01_spine/bip01_spine1/bip01_neck/bip01_r_clavicle/bip01_r_upperarm/bip01_r_forearm/bip01_r_hand/bip01_r_finger3/bip01_r_finger31/bip01_r_finger32
+    m_Weight: 0

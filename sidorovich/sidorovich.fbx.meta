@@ -38,7 +38,7 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: trader_motion.object|$editor
+      name: '[dupe]$editor'
       takeName: trader_motion.object|$editor
       internalID: -6923959058865686035
       firstFrame: 0
@@ -67,36 +67,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|Action
-      takeName: trader_motion.object|Action
-      internalID: 400380106716888873
-      firstFrame: 0
-      lastFrame: 0
-      wrapMode: 0
-      orientationOffsetY: 0
-      level: 0
-      cycleOffset: 0
-      loop: 0
-      hasAdditiveReferencePose: 0
-      loopTime: 0
-      loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
-      loopBlendPositionXZ: 0
-      keepOriginalOrientation: 0
-      keepOriginalPositionY: 1
-      keepOriginalPositionXZ: 0
-      heightFromFeet: 0
-      mirror: 0
-      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
-      curves: []
-      events: []
-      transformMask: []
-      maskType: 3
-      maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 0
-    - serializedVersion: 16
-      name: trader_motion.object|alko
+      name: idle_phrase_0
       takeName: trader_motion.object|alko
       internalID: 2390343016810788803
       firstFrame: 0
@@ -154,7 +125,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|cheshit
+      name: idle_scratching
       takeName: trader_motion.object|cheshit
       internalID: -8304739308112423699
       firstFrame: 0
@@ -183,7 +154,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|chitaet
+      name: reading
       takeName: trader_motion.object|chitaet
       internalID: 950329632507962378
       firstFrame: 0
@@ -212,7 +183,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|chitaet_idle
+      name: reading_to_idle
       takeName: trader_motion.object|chitaet_idle
       internalID: -1985168850611493057
       firstFrame: 0
@@ -241,7 +212,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|davay
+      name: idle_davay
       takeName: trader_motion.object|davay
       internalID: 1681416624189418854
       firstFrame: 0
@@ -270,7 +241,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|death_init
+      name: '[dupe]_trader_motion.object|death_init'
       takeName: trader_motion.object|death_init
       internalID: -7334781758024488034
       firstFrame: 0
@@ -299,7 +270,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|hello
+      name: fistlap_hello
       takeName: trader_motion.object|hello
       internalID: -4965830607822569689
       firstFrame: 0
@@ -328,7 +299,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle
+      name: idle
       takeName: trader_motion.object|idle
       internalID: 1949256300585519581
       firstFrame: 0
@@ -357,7 +328,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0
+      name: idle_lookover
       takeName: trader_motion.object|idle_0
       internalID: -5155507562493430346
       firstFrame: 0
@@ -386,7 +357,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_00
+      name: knees
       takeName: trader_motion.object|idle_00
       internalID: 2948861482970702305
       firstFrame: 0
@@ -415,7 +386,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_def_0
+      name: fistlap_idle_0
       takeName: trader_motion.object|idle_0_def_0
       internalID: 8510013274508312747
       firstFrame: 0
@@ -444,7 +415,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_spec_click_0
+      name: fistlap_notebook_typing
       takeName: trader_motion.object|idle_0_spec_click_0
       internalID: 8038204993145908985
       firstFrame: 0
@@ -473,7 +444,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_spec_scratch_0
+      name: fistlap_scratching
       takeName: trader_motion.object|idle_0_spec_scratch_0
       internalID: -6244623556839686606
       firstFrame: 0
@@ -502,7 +473,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_talk_0
+      name: fistlap_gesture
       takeName: trader_motion.object|idle_0_talk_0
       internalID: 1935545639605896604
       firstFrame: 0
@@ -531,7 +502,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_talk_1
+      name: fistlap_lookcloser
       takeName: trader_motion.object|idle_0_talk_1
       internalID: 284135887730958853
       firstFrame: 0
@@ -560,7 +531,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_talk_2
+      name: '[dupe]trader_motion.object|idle_0_talk_2'
       takeName: trader_motion.object|idle_0_talk_2
       internalID: 8362977871016811659
       firstFrame: 0
@@ -589,7 +560,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_talk_3
+      name: fistlap_idle_1
       takeName: trader_motion.object|idle_0_talk_3
       internalID: 7191758941673359147
       firstFrame: 0
@@ -618,7 +589,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_to_idle_1
+      name: fistlap_to_four
       takeName: trader_motion.object|idle_0_to_idle_1
       internalID: 943159419093203024
       firstFrame: 0
@@ -647,7 +618,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_0_to_idle_2
+      name: fistlap_to_spinka
       takeName: trader_motion.object|idle_0_to_idle_2
       internalID: 3726298376458484805
       firstFrame: 0
@@ -676,7 +647,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_1
+      name: idle_var_1
       takeName: trader_motion.object|idle_1
       internalID: 3205847025541214290
       firstFrame: 0
@@ -705,7 +676,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_1_spec_think_0
+      name: four
       takeName: trader_motion.object|idle_1_spec_think_0
       internalID: -1306535723441648388
       firstFrame: 0
@@ -734,7 +705,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_1_spec_think_1
+      name: four_typing
       takeName: trader_motion.object|idle_1_spec_think_1
       internalID: -5858855594938843859
       firstFrame: 0
@@ -763,7 +734,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_1_to_idle_0
+      name: four_to_fistlap
       takeName: trader_motion.object|idle_1_to_idle_0
       internalID: 4895741514054992802
       firstFrame: 0
@@ -792,7 +763,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_2
+      name: spinka_var_1
       takeName: trader_motion.object|idle_2
       internalID: -3512253193588193139
       firstFrame: 0
@@ -821,7 +792,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_2_def_0
+      name: spinka_var_0
       takeName: trader_motion.object|idle_2_def_0
       internalID: 1158747129774021947
       firstFrame: 0
@@ -850,7 +821,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_2_talk_0
+      name: spinka_gesture
       takeName: trader_motion.object|idle_2_talk_0
       internalID: 2604698541592491783
       firstFrame: 0
@@ -879,7 +850,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_2_talk_1
+      name: spinka_var_2
       takeName: trader_motion.object|idle_2_talk_1
       internalID: -6805857009320401183
       firstFrame: 0
@@ -908,7 +879,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_2_talk_2
+      name: spinka_fingerdrum
       takeName: trader_motion.object|idle_2_talk_2
       internalID: -1791832928715073269
       firstFrame: 0
@@ -937,7 +908,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_2_talk_3
+      name: '[dupe]trader_motion.object|idle_2_talk_3'
       takeName: trader_motion.object|idle_2_talk_3
       internalID: 3905732786944361921
       firstFrame: 0
@@ -966,7 +937,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_2_to_idle_0
+      name: spinka_to_fistlap
       takeName: trader_motion.object|idle_2_to_idle_0
       internalID: -3061333433129335566
       firstFrame: 0
@@ -995,7 +966,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_chitaet
+      name: idle_to_reading
       takeName: trader_motion.object|idle_chitaet
       internalID: 8727779159549593422
       firstFrame: 0
@@ -1024,7 +995,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_looped
+      name: '[dupe]idle'
       takeName: trader_motion.object|idle_looped
       internalID: 8478960054434177415
       firstFrame: 0
@@ -1035,7 +1006,7 @@ ModelImporter:
       cycleOffset: 0
       loop: 0
       hasAdditiveReferencePose: 0
-      loopTime: 0
+      loopTime: 1
       loopBlend: 0
       loopBlendOrientation: 0
       loopBlendPositionY: 0
@@ -1053,7 +1024,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_non_stop
+      name: '[dupe]trader_motion.object|idle_non_stop'
       takeName: trader_motion.object|idle_non_stop
       internalID: -4017271706805295314
       firstFrame: 0
@@ -1082,7 +1053,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|idle_spinka
+      name: idle_to_spinka
       takeName: trader_motion.object|idle_spinka
       internalID: 7145883348124295515
       firstFrame: 0
@@ -1111,7 +1082,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|molodec
+      name: spinka_phrase_molodec
       takeName: trader_motion.object|molodec
       internalID: 1150695143089111111
       firstFrame: 0
@@ -1140,7 +1111,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|palci
+      name: idle_fingerdrum
       takeName: trader_motion.object|palci
       internalID: -786596177131035915
       firstFrame: 0
@@ -1169,7 +1140,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|pereday_svoim_ya__
+      name: spinka_phrase_ya
       takeName: trader_motion.object|pereday_svoim_ya__
       internalID: 6890041664669200618
       firstFrame: 0
@@ -1198,7 +1169,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|perehod_0
+      name: idle_to_fistlap
       takeName: trader_motion.object|perehod_0
       internalID: -7912597394738307888
       firstFrame: 0
@@ -1227,7 +1198,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|perehod_1
+      name: fistlap_to_idle
       takeName: trader_motion.object|perehod_1
       internalID: 2648193481562577843
       firstFrame: 0
@@ -1256,7 +1227,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|prines
+      name: idle_phrase_prines
       takeName: trader_motion.object|prines
       internalID: 1555341001470444387
       firstFrame: 0
@@ -1285,7 +1256,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|rot_5
+      name: face_0
       takeName: trader_motion.object|rot_5
       internalID: 8237788979585028948
       firstFrame: 0
@@ -1314,7 +1285,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|spinka
+      name: '[dupe]trader_motion.object|spinka'
       takeName: trader_motion.object|spinka
       internalID: 5110863975561850582
       firstFrame: 0
@@ -1343,7 +1314,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|spinka_idle
+      name: spinka_to_idle
       takeName: trader_motion.object|spinka_idle
       internalID: -7357610614938408723
       firstFrame: 0
@@ -1372,7 +1343,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|spinka_non_stop
+      name: '[dupe]trader_motion.object|spinka_non_stop'
       takeName: trader_motion.object|spinka_non_stop
       internalID: -9085730385486957207
       firstFrame: 0
@@ -1401,7 +1372,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|spinka_talk_0
+      name: '[dupe]trader_motion.object|spinka_talk_0'
       takeName: trader_motion.object|spinka_talk_0
       internalID: -7723488511170309403
       firstFrame: 0
@@ -1430,7 +1401,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|spinka_talk_1
+      name: '[dupe]trader_motion.object|spinka_talk_1'
       takeName: trader_motion.object|spinka_talk_1
       internalID: -5372664004768781345
       firstFrame: 0
@@ -1459,7 +1430,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|stand_die
+      name: '[dupe]trader_motion.object|stand_die'
       takeName: trader_motion.object|stand_die
       internalID: -3640263137238156201
       firstFrame: 0
@@ -1488,7 +1459,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|stand_die_0
+      name: '[dupe]trader_motion.object|stand_die_0'
       takeName: trader_motion.object|stand_die_0
       internalID: 806638124768435374
       firstFrame: 0
@@ -1517,7 +1488,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_0
+      name: face_talk_neutral
       takeName: trader_motion.object|talk_0
       internalID: -7186500990438100784
       firstFrame: 0
@@ -1546,7 +1517,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_1
+      name: face_talk
       takeName: trader_motion.object|talk_1
       internalID: -1931266103092756370
       firstFrame: 0
@@ -1575,7 +1546,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_2
+      name: face_talk_angry
       takeName: trader_motion.object|talk_2
       internalID: 93559121898743382
       firstFrame: 0
@@ -1604,7 +1575,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_3
+      name: face_talk_angry (1)
       takeName: trader_motion.object|talk_3
       internalID: 8486367525653690699
       firstFrame: 0
@@ -1633,7 +1604,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_4
+      name: face_talk_happy
       takeName: trader_motion.object|talk_4
       internalID: -2012657290593360969
       firstFrame: 0
@@ -1662,7 +1633,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_angry_0
+      name: face_talk (4)
       takeName: trader_motion.object|talk_angry_0
       internalID: -3170492248609711833
       firstFrame: 0
@@ -1691,7 +1662,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_glad_0
+      name: face_talk (5)
       takeName: trader_motion.object|talk_glad_0
       internalID: 7132367436952668102
       firstFrame: 0
@@ -1720,7 +1691,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|talk_kind_0
+      name: face_talk (6)
       takeName: trader_motion.object|talk_kind_0
       internalID: 5672273958687730506
       firstFrame: 0
@@ -1749,7 +1720,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|test
+      name: idle_scratch
       takeName: trader_motion.object|test
       internalID: 6831107696249056048
       firstFrame: 0
@@ -1778,7 +1749,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|trade
+      name: '[dupe]trader_motion.object|trade'
       takeName: trader_motion.object|trade
       internalID: 1950903105826926533
       firstFrame: 0
@@ -1807,7 +1778,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|vstuplenie
+      name: idle_monolog1
       takeName: trader_motion.object|vstuplenie
       internalID: 4409310769548612612
       firstFrame: 0
@@ -1836,7 +1807,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|vstuplenie_2
+      name: idle_monolog2
       takeName: trader_motion.object|vstuplenie_2
       internalID: -3918883003598190455
       firstFrame: 0
@@ -1865,7 +1836,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|vstuplenie_head
+      name: '[dupe]trader_motion.object|vstuplenie_head'
       takeName: trader_motion.object|vstuplenie_head
       internalID: -1002123179741563389
       firstFrame: 0
@@ -1894,7 +1865,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|wonder
+      name: idle_jump
       takeName: trader_motion.object|wonder
       internalID: -1174273648853596331
       firstFrame: 0
@@ -1923,7 +1894,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: trader_motion.object|zatylok
+      name: idle_zatylok
       takeName: trader_motion.object|zatylok
       internalID: -7136094958582466668
       firstFrame: 0
@@ -2010,7 +1981,7 @@ ModelImporter:
     legStretch: 0.05
     feetSpacing: 0
     globalScale: 1
-    rootMotionBoneName: 
+    rootMotionBoneName: trader_motion.object
     hasTranslationDoF: 0
     hasExtraRoot: 0
     skeletonHasParents: 1
@@ -2018,7 +1989,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 0
+  avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
